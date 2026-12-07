@@ -13,8 +13,15 @@ import { CaseStudySolution } from "@/components/caseStudy/CaseStudySolution";
 import { CaseStudyResults } from "@/components/caseStudy/CaseStudyResults";
 import { CaseStudyNavigation } from "@/components/caseStudy/CaseStudyNavigation";
 import { AmaTravelCaseStudy } from "@/components/caseStudy/AmaTravelCaseStudy";
+import { AtalaCaseStudy } from "@/components/caseStudy/AtalaCaseStudy";
 import { CaseStudyCarousel } from "@/components/caseStudy/CaseStudyCarousel";
 import { CaseStudyTopNavigation } from "@/components/caseStudy/CaseStudyTopNavigation";
+
+type HeroAction = {
+  label: string;
+  href: string;
+  external?: boolean;
+};
 
 export function CaseStudy() {
   const { slug } = useParams();
@@ -31,6 +38,18 @@ export function CaseStudy() {
         <Navbar />
 
         <AmaTravelCaseStudy />
+
+        <Footer />
+      </main>
+    );
+  }
+
+  if (caseStudy.slug === "atala-prism") {
+    return (
+      <main>
+        <Navbar />
+
+        <AtalaCaseStudy />
 
         <Footer />
       </main>
@@ -69,7 +88,7 @@ export function CaseStudy() {
 
         {caseStudy.hero.actions?.length > 0 && (
           <div className="mt-8 flex flex-wrap gap-4">
-            {caseStudy.hero.actions.map((action) => (
+            {caseStudy.hero.actions.map((action: HeroAction) => (
               <a
                 key={action.label}
                 href={action.href}

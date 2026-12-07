@@ -13,6 +13,18 @@ export const featuredProjectsData = {
   projects: [
     {
       id: "01",
+      slug: "atala-prism",
+      title: "Atala PRISM",
+      description:
+        "Turned research insights into UX flows and polished UI for a digital identity platform, while contributing to its React implementation.",
+      tags: ["Identity", "Product Design", "React"],
+      image: atalaHero,
+      problem: "Complex credential workflows",
+      role: "Product Design + UX Flows",
+      outcome: "Product discovery",
+    },
+    {
+      id: "02",
       slug: "travel-insurance-audit",
       title: "Travel Insurance UX Audit",
       description:
@@ -24,7 +36,7 @@ export const featuredProjectsData = {
       outcome: "Redesign proposal",
     },
     {
-      id: "02",
+      id: "03",
       slug: "rh-ai-product",
       title: "Airforce AI Workspace",
       description:
@@ -33,18 +45,6 @@ export const featuredProjectsData = {
       image: airforceHero,
       problem: "Fragmented recruiting workflows",
       role: "Product & Visual Design",
-      outcome: "Product discovery",
-    },
-    {
-      id: "03",
-      slug: "atala-prism",
-      title: "Atala PRISM",
-      description:
-        "Turned research insights into UX flows and polished UI for a digital identity platform, while contributing to its React implementation.",
-      tags: ["Identity", "Product Design", "React"],
-      image: atalaHero,
-      problem: "Complex credential workflows",
-      role: "Product Design + UX Flows",
       outcome: "Product discovery",
     },
     {
