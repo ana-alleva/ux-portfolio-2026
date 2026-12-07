@@ -17,7 +17,7 @@ export function AmaTravelContext({
   image,
 }: AmaTravelContextProps) {
   return (
-    <section className="mx-auto max-w-7xl px-8 py-20 md:py-28">
+    <section className="mx-auto max-w-7xl px-8 py-10 md:py-28">
       <div className="grid gap-10 lg:grid-cols-[1.5fr_0.5fr] lg:items-start">
         <div>
           <p className="text-xs uppercase tracking-[0.3em] text-pink-500">

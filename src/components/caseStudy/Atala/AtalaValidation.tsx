@@ -8,7 +8,7 @@ export function AtalaValidation({
   paragraphs,
 }: AtalaValidationProps) {
   return (
-    <section className="mx-auto max-w-7xl px-8">
+    <section className="mx-auto max-w-7xl px-8 py-10 md:py-0">
       <div className="rounded-2xl border border-border bg-card p-6 md:p-10">
         <h2 className="text-4xl leading-none text-white md:text-5xl">
           {title}

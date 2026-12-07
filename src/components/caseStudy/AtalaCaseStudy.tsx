@@ -31,7 +31,7 @@ export function AtalaCaseStudy() {
   }
 
   return (
-    <div className="pb-20">
+    <div className="pb-10 md:pb-20">
       <AtalaHero
         badge={caseStudy.hero.badge}
         title={caseStudy.hero.title}

@@ -34,7 +34,10 @@ export function AtalaHero({
   note,
 }: AtalaHeroProps) {
   return (
-    <section id="top" className="mx-auto max-w-7xl px-8 pt-24 md:pt-32">
+    <section
+      id="top"
+      className="mx-auto max-w-7xl px-8 pb-10 pt-24 md:pb-0 md:pt-32"
+    >
       <div className="flex flex-col items-start">
         <CaseStudyTopNavigation currentSlug="atala-prism" />
 

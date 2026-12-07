@@ -71,7 +71,7 @@ export function CaseStudy() {
     <main>
       <Navbar />
 
-      <section className="mx-auto max-w-7xl px-8 pb-20 pt-24 md:pt-32">
+      <section className="mx-auto max-w-7xl px-8 pb-10 pt-24 md:pb-20 md:pt-32">
         <div className="mt-4 flex flex-col items-start gap-4 md:mt-0">
           <CaseStudyTopNavigation currentSlug={caseStudy.slug} />
 

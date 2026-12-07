@@ -15,7 +15,7 @@ export function AmaTravelOutcomes({
   description,
 }: AmaTravelOutcomesProps) {
   return (
-    <section className="mx-auto max-w-7xl px-8 py-20 md:py-28">
+    <section className="mx-auto max-w-7xl px-8 py-10 md:py-28">
       <h2 className="text-4xl leading-none text-white md:text-6xl">{title}</h2>
 
       <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">

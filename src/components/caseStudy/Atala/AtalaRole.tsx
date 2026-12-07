@@ -5,7 +5,7 @@ type AtalaRoleProps = {
 
 export function AtalaRole({ title, items }: AtalaRoleProps) {
   return (
-    <section className="mx-auto max-w-7xl px-8">
+    <section className="mx-auto max-w-7xl px-8 py-10 md:py-0">
       {/* ana sacaste py-28  */}
       <div className="rounded-2xl border border-border bg-card px-8 p-6 md:p-10">
         <h2 className="text-4xl leading-none text-white md:text-5xl">

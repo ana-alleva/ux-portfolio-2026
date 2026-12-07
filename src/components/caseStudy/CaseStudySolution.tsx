@@ -21,7 +21,7 @@ export function CaseStudySolution({
   features,
 }: CaseStudySolutionProps) {
   return (
-    <section className="border-b border-border pt-4 md:py-20 lg:py-28">
+    <section className="border-b border-border py-10 md:py-20 lg:py-28">
       <Badge variant="outline">{badge}</Badge>
 
       <h2 className="mt-6 max-w-4xl text-4xl leading-none text-white md:text-6xl">

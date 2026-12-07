@@ -20,7 +20,7 @@ export function AmaTravelDesignDecisions({
   decisions,
 }: AmaTravelDesignDecisionsProps) {
   return (
-    <section className="mx-auto max-w-7xl px-8">
+    <section className="mx-auto max-w-7xl px-8 py-10 md:py-0">
       {/* sacaste el py28 y p20 */}
       <div className="flex flex-col gap-10">
         {decisions.map((item) => (

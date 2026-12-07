@@ -20,7 +20,7 @@ export function CaseStudyInsights({
   cards,
 }: CaseStudyInsightsProps) {
   return (
-    <section className="border-b border-border py-24">
+    <section className="border-b border-border py-10 md:py-24">
       <div className="mx-auto max-w-7xl">
         <Badge variant="outline">{badge}</Badge>
 
