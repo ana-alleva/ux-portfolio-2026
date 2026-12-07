@@ -57,7 +57,7 @@ export const caseStudies = [
       actions: [
         {
           label: "View Live Demo",
-          href: "https://www.youtube.com/watch?v=kSl__ZrsIdQ",
+          href: "https://www.youtube.com/watch?v=8sDqtLcyxts&t=42s",
           external: true,
         },
       ],
