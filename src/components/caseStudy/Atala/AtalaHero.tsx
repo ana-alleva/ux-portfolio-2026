@@ -21,6 +21,7 @@ type AtalaHeroProps = {
   image: string;
   details: HeroDetail[];
   actions?: HeroAction[];
+  note?: string;
 };
 
 export function AtalaHero({
@@ -30,6 +31,7 @@ export function AtalaHero({
   image,
   details,
   actions,
+  note,
 }: AtalaHeroProps) {
   return (
     <section id="top" className="mx-auto max-w-7xl px-8 pt-24 md:pt-32">
@@ -88,6 +90,12 @@ export function AtalaHero({
           onContextMenu={(event) => event.preventDefault()}
           className="mt-10 h-auto w-full rounded-xl object-contain md:mt-16 md:rounded-3xl"
         />
+
+        {note && (
+          <p className="mt-4 max-w-3xl text-sm leading-6 text-primary">
+            {note}
+          </p>
+        )}
       </div>
     </section>
   );

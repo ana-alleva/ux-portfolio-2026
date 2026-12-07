@@ -34,6 +34,7 @@ export const caseStudies = [
         "Designing a connected digital credential ecosystem for issuing, receiving, managing, and verifying credentials across web, mobile, and browser experiences.",
 
       image: atalaHero,
+      note: "The screens shown here are a self-initiated redesign. The product shipped in 2020 with an earlier interface, and another team later rebranded it. IOHK was not involved in this version.",
       details: [
         {
           label: "Client",
@@ -56,7 +57,7 @@ export const caseStudies = [
       actions: [
         {
           label: "View Live Demo",
-          href: "https://www.youtube.com/watch?v=wemcgPA3IPQ",
+          href: "https://www.youtube.com/watch?v=kSl__ZrsIdQ",
           external: true,
         },
       ],
@@ -70,7 +71,8 @@ export const caseStudies = [
 
       opportunity: {
         title: "The opportunity",
-        description: "Agregar",
+        description:
+          "Give institutions one place to create and issue credentials, and give people a clear way to receive and share them without having to understand the technology underneath.",
       },
 
       image: atalaResearch,
@@ -81,33 +83,41 @@ export const caseStudies = [
       items: [
         "Atala PRISM was a decentralized identity product created for IOHK. I joined the project through ATIX Labs and designed interfaces across three connected products: a management console for issuing authorities, a mobile wallet for credential holders, and a browser wallet for reviewing and verifying credentials.",
         "I joined the project after the initial research phase. Working from the research and product requirements already defined by the team, I translated those findings into user flows and interfaces across the management console, mobile wallet, and browser wallet.",
-        "Agregar",
+        "Turning early sketches into complete flows with the PM and PO",
+        "UX/UI design for the console, mobile wallet, and browser wallet",
+        "Front-end layout in React alongside developers",
       ],
     },
 
     learnings: {
       title: "What Guided the Interface",
 
-      tags: ["Agregar"],
+      tags: [
+        "Digital Identity",
+        "Credential Issuance",
+        "KYC",
+        "Cross-Platform Design",
+        "Trust",
+      ],
 
       cards: [
         {
           number: "01",
-          label: "Agregar",
+          label: "Guidance",
           title: "Explain the Next Action",
           description:
             "Flows needed to communicate what was happening, what users needed to do, and the result of each decision.",
         },
         {
           number: "02",
-          label: "Agregar",
+          label: "Consistency",
           title: "Create Cross-Platform Consistency",
           description:
             "Shared visual and interaction patterns connected the console, mobile wallet, and browser wallet.",
         },
         {
           number: "03",
-          label: "Agregar",
+          label: "Control",
           title: "Balance Flexibility and Control",
           description:
             "Issuing authorities needed to customize credentials without turning the process into an overwhelming configuration experience.",
@@ -120,19 +130,21 @@ export const caseStudies = [
         title: "Complex Identity Flows",
 
         problem:
-          "I needed to understand credential issuance, verification, decentralized identity, and KYC before translating them into usable product flows.",
+          "Issuers needed to customize credentials and assign them to groups of people, in a process that involved decentralized identity and KYC.",
 
-        decision: "Agregar",
+        decision:
+          "There was no existing console to build on. I designed the flows for customizing a credential and assigning it to a group of users.",
 
-        why: "Agregar",
+        why: "Organize the tool around the issuer's task, not the technology behind it.",
 
         image: atalaSolution1,
 
         imageLabel: "Management Console",
 
         takeaway: {
-          label: "Agregar",
-          description: "Agregar",
+          label: "Starting from zero",
+          description:
+            "With no earlier version to improve, I had to understand how issuing worked before deciding what belonged on each screen.",
         },
       },
       {
@@ -142,17 +154,19 @@ export const caseStudies = [
         problem:
           "The management console, mobile wallet, and browser wallet needed to behave as one coherent ecosystem.",
 
-        decision: "Agregar",
+        decision:
+          "I designed the flows for all three products, following a credential from the console where it is issued to the wallet where it is kept. KYC was the hardest part of the mobile app.",
 
-        why: "Agregar",
+        why: "A credential should be recognizable wherever it appears.",
 
         image: atalaSolution2,
 
         imageLabel: "Mobile Wallet",
 
         takeaway: {
-          label: "Agregar",
-          description: "Agregar",
+          label: "One credential, three products",
+          description:
+            "Each product serves a different person, but they all handle the same credential. That gave me a shared starting point for the design.",
         },
       },
       {
@@ -162,17 +176,19 @@ export const caseStudies = [
         problem:
           "Sensitive identity actions needed to communicate control and clarity without overwhelming users with technical complexity.",
 
-        decision: "Agregar",
+        decision:
+          "I researched smart contracts before designing the browser wallet, then focused the interface on reviewing a credential request before acting on it.",
 
-        why: "Agregar",
+        why: "People should know what they are approving before they approve it.",
 
         image: atalaSolution3,
 
         imageLabel: "Browser Wallet",
 
         takeaway: {
-          label: "Agregar",
-          description: "Agregar",
+          label: "Clarity before approval",
+          description:
+            "I needed to understand the technical process well enough to decide what people had to see and what could stay in the background.",
         },
       },
     ],
@@ -206,11 +222,16 @@ export const caseStudies = [
       ],
     },
     evaluation: {
-      title: "Agregar",
+      title: "How the design was reviewed",
 
-      description: "Agregar",
+      description:
+        "I worked through the flows with the PM and PO, and the PO left feedback directly in Figma. Building layouts in React with developers also kept the designs close to what we could ship. We didn't run usability tests, so today I would start by testing KYC and credential requests with first-time users.",
 
-      criteria: ["Agregar"],
+      criteria: [
+        "Flow discussions with the PM and PO",
+        "PO feedback in Figma",
+        "Front-end work with developers",
+      ],
     },
     outcomes: {
       title: "From Design to Production",
@@ -231,14 +252,14 @@ export const caseStudies = [
       ],
 
       description:
-        "The product was released to production as a connected ecosystem spanning web, mobile, and browser experiences. The project strengthened my ability to work within a technically complex domain and collaborate closely with engineering.",
+        "The product was released to production as a connected ecosystem spanning web, mobile, and browser experiences. The project strengthened my ability to work within a technically complex domain and collaborate closely with engineering. The mobile app launched on iOS and Android in mid-2020 and passed 5,000 downloads on Android. At the time, IOHK was running a pilot in Georgia to let employers verify graduate qualifications.",
     },
     validation: {
-      title: "Agregar",
+      title: "What I took from the project",
 
       paragraphs: [
         "Understanding the domain is essential before simplifying a complex technical workflow.",
-        "Consistent interaction patterns help users move confidently across connected products.",
+        "Designing three products together made it easier to spot where the same credential needed to look and behave the same way.",
         "Credential customization needs to balance organizational flexibility with a clear and controlled workflow.",
         "Collaborating directly with developers connected design decisions with reusable React components.",
       ],

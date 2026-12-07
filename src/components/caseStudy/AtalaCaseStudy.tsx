@@ -38,6 +38,7 @@ export function AtalaCaseStudy() {
         description={caseStudy.hero.description}
         image={caseStudy.hero.image}
         details={caseStudy.hero.details}
+        note={caseStudy.hero.note}
         actions={caseStudy.hero.actions}
       />
       <AtalaContext
