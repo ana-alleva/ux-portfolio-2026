@@ -34,13 +34,19 @@ export function CaseStudyResults({
       </p>
 
       {/* Metrics */}
-      <div className="mt-16 grid grid-cols-1 gap-6 md:grid-cols-3">
+      <div
+        className={`mt-16 grid grid-cols-1 gap-6 ${
+          metrics.length === 2 ? "md:grid-cols-2" : "md:grid-cols-3"
+        }`}
+      >
         {metrics.map((metric) => (
           <div
             key={metric.label}
             className="rounded-3xl border border-border bg-card p-8"
           >
-            <h3 className="text-5xl text-pink-500">{metric.value}</h3>
+            <h3 className="text-4xl text-pink-500 md:text-5xl">
+              {metric.value}
+            </h3>
 
             <p className="mt-4 text-primary">{metric.label}</p>
           </div>

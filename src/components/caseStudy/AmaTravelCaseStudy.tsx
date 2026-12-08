@@ -38,6 +38,7 @@ export function AmaTravelCaseStudy() {
         description={caseStudy.hero.description}
         image={caseStudy.hero.image}
         details={caseStudy.hero.details}
+        highlight={caseStudy.hero.highlight}
         actions={caseStudy.hero.actions}
       />
       <AmaTravelContext

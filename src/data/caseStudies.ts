@@ -155,7 +155,7 @@ export const caseStudies = [
           "The management console, mobile wallet, and browser wallet needed to behave as one coherent ecosystem.",
 
         decision:
-          "I designed the flows for all three products, following a credential from the console where it is issued to the wallet where it is kept. KYC was the hardest part of the mobile app.",
+          "I designed the flows for all three products, following a credential from the console where it is issued to the wallet where it is kept. Identity verification was the hardest part of the mobile app: people were asked for sensitive documents inside a new kind of app, and any blurry photo or unclear status could end the process. I focused on explaining why each step was needed and what would happen next.",
 
         why: "A credential should be recognizable wherever it appears.",
 
@@ -238,16 +238,16 @@ export const caseStudies = [
 
       metrics: [
         {
+          value: "5,000+",
+          label: "Android Downloads",
+        },
+        {
+          value: "~25",
+          label: "Core Flows",
+        },
+        {
           value: "3",
           label: "Connected Products",
-        },
-        {
-          value: "Live",
-          label: "Released to Production",
-        },
-        {
-          value: "React",
-          label: "Component Collaboration",
         },
       ],
 
@@ -273,8 +273,13 @@ export const caseStudies = [
       badge: "Travel Insurance",
       title: "Making Travel Insurance Easier to Understand and Compare",
       description:
-        "I reviewed the travel insurance journey to understand where people get confused, hesitate, or abandon the purchase.",
+        "I audited AMA's travel insurance journey against 3 competitors (Allianz, Assist Card and InsureMyTrip) across 5 criteria: navigation, language, visual design, cognitive load, and trust.",
 
+      highlight: {
+        value: "20%",
+        label:
+          "drop in completed purchases, found through discovery and UX research. This is what the project set out to fix.",
+      },
       image: travelHero,
       details: [
         {
@@ -346,7 +351,7 @@ export const caseStudies = [
           label: "Speed",
           title: "Too much effort before value",
           description:
-            "AMA required seven steps before reaching a quote, while the benchmarked competitors surfaced pricing through much shorter entry flows.",
+            "AMA required 7 steps before showing a price. All 3 competitors showed it in 1. AMA's pages loaded fastest (2s vs 10–15s), so the problem wasn't speed, it was the number of steps.",
         },
         {
           number: "02",
@@ -360,7 +365,7 @@ export const caseStudies = [
           label: "Clarity",
           title: "The problem wasn’t simply the amount of information",
           description:
-            "AMA used a similar number of inputs to some competitors, but unclear grouping and validation made the experience feel more demanding.",
+            "AMA asked for 6 fields, the same as Allianz, but scored 3/5 on section clarity vs 5/5 for every competitor. Errors appeared late, far from the field, and duplicated at the top of the page.",
         },
       ],
     },
@@ -417,7 +422,7 @@ export const caseStudies = [
           "The purchase experience asked users to commit without providing enough reassurance around payment security, pricing transparency, and purchase protection.",
 
         decision:
-          "I benchmarked high-consideration checkout experiences to identify trust patterns that could strengthen the insurance purchase flow.",
+          "I prioritized four trust cues found across competitors: visible security statements, recognizable payment logos, a transparent price summary and refund guarantees. I left out social proof, because it didn't help people understand coverage.",
 
         why: "At the point of payment, reducing perceived risk is as important as explaining the product clearly.",
 
@@ -479,24 +484,24 @@ export const caseStudies = [
       metrics: [
         {
           value: "7 → 4",
-          label: "Proposed quote-flow steps",
+          label: "Proposed steps",
         },
         {
-          value: "Earlier",
-          label: "Price visibility",
+          value: "3",
+          label: "Competitors benchmarked",
         },
         {
-          value: "Side-by-side",
-          label: "Plan comparison",
+          value: "5",
+          label: "Evaluation criteria",
         },
         {
-          value: "Clearer",
-          label: "Decision guidance",
+          value: "1",
+          label: "Step to price in all competitors",
         },
       ],
 
       description:
-        "The redesign direction addresses the major opportunities identified in the audit: shorten the path to a quote, surface price earlier, standardize plan comparison, strengthen visual decision cues, improve navigation, and reduce unnecessary cognitive load.",
+        "The redesign direction addresses the major opportunities identified in the audit: shorten the path to a quote, surface price earlier, standardize plan comparison, strengthen visual decision cues, improve navigation, and reduce unnecessary cognitive load. Stakeholders approved the analysis and the recommendations. The redesign was put on hold until the team could estimate the development cost.",
     },
     validation: {
       title: "What I’d validate next",
@@ -654,7 +659,7 @@ export const caseStudies = [
           eyebrow: "AI Conversation",
           title: "Designing Tools for AI-Assisted Tasks",
           description:
-            "I designed a command panel that gave recruiters quick access to AI-assisted actions such as extracting text, searching information, analyzing files, and generating content within the same workspace.",
+            'Chat made information easier to reach, but harder to discover: an empty input doesn\'t tell you what you can ask. To fix that, we added slash commands: typing "/" opens a command panel with the available AI actions, such as extracting text, searching information, analyzing files and generating content. People could see what was possible without guessing the right prompt. The tradeoff we accepted: comparing many candidates side by side is still easier in a table, so chat worked best for retrieving and generating, not for scanning.',
           image: aiforceSolution2,
         },
         {
@@ -675,16 +680,12 @@ export const caseStudies = [
 
       metrics: [
         {
-          value: "AI",
-          label: "Product",
+          value: "~10",
+          label: "Core Workflows",
         },
         {
-          value: "React",
-          label: "Implementation",
-        },
-        {
-          value: "3",
-          label: "Design Team",
+          value: "Discovery → Prototype",
+          label: "Taken from discovery to a working prototype",
         },
       ],
 
