@@ -28,7 +28,7 @@ export function AmaTravelDesignDecisions({
         {decisions.map((item) => (
           <article
             key={item.number}
-            className="rounded-2xl border border-border bg-card p-6 md:p-10"
+            className="border-t border-border pt-10 md:rounded-2xl md:border md:bg-card md:p-10"
           >
             <p className="text-xs uppercase tracking-[0.2em] text-pink-500">
               Design Decision {item.number}
