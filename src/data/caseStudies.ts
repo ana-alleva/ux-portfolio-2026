@@ -104,23 +104,23 @@ export const caseStudies = [
         {
           number: "01",
           label: "Guidance",
-          title: "Explain the Next Action",
+          title: "Say Why Before Asking",
           description:
-            "Flows needed to communicate what was happening, what users needed to do, and the result of each decision.",
+            "Holders were asked for sensitive documents inside a new kind of app. Every verification step explained why the data was needed and what would happen next, so a blurry photo or a pending status didn't feel like a dead end.",
         },
         {
           number: "02",
           label: "Consistency",
-          title: "Create Cross-Platform Consistency",
+          title: "One Credential, Three Products",
           description:
-            "Shared visual and interaction patterns connected the console, mobile wallet, and browser wallet.",
+            "A university issues a degree in the console, a student keeps it in the mobile wallet, and an employer reviews it through the browser wallet. The credential kept the same structure and visual identity in all three, so each person recognized it as the same degree.",
         },
         {
           number: "03",
           label: "Control",
-          title: "Balance Flexibility and Control",
+          title: "Review Before Anything Is Final",
           description:
-            "Issuing authorities needed to customize credentials without turning the process into an overwhelming configuration experience.",
+            "Issuing or sharing a credential can't be undone. Issuers reviewed a credential before issuing it to a group, and holders saw exactly what was being requested before approving.",
         },
       ],
     },
@@ -133,7 +133,7 @@ export const caseStudies = [
           "Issuers needed to customize credentials and assign them to groups of people, in a process that involved decentralized identity and KYC.",
 
         decision:
-          "There was no existing console to build on. I designed the flows for customizing a credential and assigning it to a group of users.",
+          "Issuers started from a template instead of a blank form, and saw a preview of the credential as the student would receive it before issuing. Templates limited how much they could customize, but made issuing to a whole group faster and harder to get wrong.",
 
         why: "Organize the tool around the issuer's task, not the technology behind it.",
 
@@ -278,7 +278,7 @@ export const caseStudies = [
       highlight: {
         value: "20%",
         label:
-          "drop in completed purchases, found through discovery and UX research. This is what the project set out to fix.",
+          "drop in completed purchases, reported by the Product Owner. My job was to find out why and propose a fix.",
       },
       image: travelHero,
       details: [
