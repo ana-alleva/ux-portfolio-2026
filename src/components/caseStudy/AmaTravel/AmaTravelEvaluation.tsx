@@ -10,7 +10,7 @@ export function AmaTravelEvaluation({
   criteria,
 }: AmaTravelEvaluationProps) {
   return (
-    <section className="mx-auto max-w-7xl px-8 py-20 md:py-28">
+    <section className="mx-auto max-w-7xl px-8 py-10 md:py-28">
       <div className="grid gap-10 lg:grid-cols-2">
         <div>
           <h2 className="text-4xl leading-none text-white md:text-6xl">

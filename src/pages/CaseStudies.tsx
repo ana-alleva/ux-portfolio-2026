@@ -13,8 +13,16 @@ import { CaseStudySolution } from "@/components/caseStudy/CaseStudySolution";
 import { CaseStudyResults } from "@/components/caseStudy/CaseStudyResults";
 import { CaseStudyNavigation } from "@/components/caseStudy/CaseStudyNavigation";
 import { AmaTravelCaseStudy } from "@/components/caseStudy/AmaTravelCaseStudy";
+import { AtalaCaseStudy } from "@/components/caseStudy/AtalaCaseStudy";
 import { CaseStudyCarousel } from "@/components/caseStudy/CaseStudyCarousel";
 import { CaseStudyTopNavigation } from "@/components/caseStudy/CaseStudyTopNavigation";
+import { ZoomableImage } from "@/components/ui/ZoomableImage";
+
+type HeroAction = {
+  label: string;
+  href: string;
+  external?: boolean;
+};
 
 export function CaseStudy() {
   const { slug } = useParams();
@@ -37,6 +45,18 @@ export function CaseStudy() {
     );
   }
 
+  if (caseStudy.slug === "atala-prism") {
+    return (
+      <main>
+        <Navbar />
+
+        <AtalaCaseStudy />
+
+        <Footer />
+      </main>
+    );
+  }
+
   if (
     !caseStudy.overview ||
     !caseStudy.challenge ||
@@ -52,7 +72,7 @@ export function CaseStudy() {
     <main>
       <Navbar />
 
-      <section className="mx-auto max-w-7xl px-8 pb-20 pt-24 md:pt-32">
+      <section className="mx-auto max-w-7xl px-8 pb-10 pt-24 md:pb-20 md:pt-32">
         <div className="mt-4 flex flex-col items-start gap-4 md:mt-0">
           <CaseStudyTopNavigation currentSlug={caseStudy.slug} />
 
@@ -69,7 +89,7 @@ export function CaseStudy() {
 
         {caseStudy.hero.actions?.length > 0 && (
           <div className="mt-8 flex flex-wrap gap-4">
-            {caseStudy.hero.actions.map((action) => (
+            {caseStudy.hero.actions.map((action: HeroAction) => (
               <a
                 key={action.label}
                 href={action.href}
@@ -96,11 +116,9 @@ export function CaseStudy() {
             title={caseStudy.hero.title}
           />
         ) : (
-          <img
+          <ZoomableImage
             src={caseStudy.hero.image}
             alt={caseStudy.hero.title}
-            draggable={false}
-            onContextMenu={(event) => event.preventDefault()}
             className="mt-8 h-auto w-full rounded-xl object-contain md:mt-20 md:rounded-3xl"
           />
         )}

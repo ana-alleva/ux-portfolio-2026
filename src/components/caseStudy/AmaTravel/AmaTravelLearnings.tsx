@@ -17,7 +17,7 @@ export function AmaTravelLearnings({
   cards,
 }: AmaTravelLearningsProps) {
   return (
-    <section className="mx-auto max-w-7xl px-8 py-20 md:py-28">
+    <section className="mx-auto max-w-7xl px-8 py-10 md:py-28">
       <h2 className="max-w-4xl text-4xl leading-none text-white md:text-6xl">
         {title}
       </h2>

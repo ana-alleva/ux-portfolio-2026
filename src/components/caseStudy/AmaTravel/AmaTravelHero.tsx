@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { CaseStudyTopNavigation } from "@/components/caseStudy/CaseStudyTopNavigation";
 import { ExternalLink } from "lucide-react";
+import { ZoomableImage } from "@/components/ui/ZoomableImage";
 
 type HeroDetail = {
   label: string;
@@ -32,7 +33,10 @@ export function AmaTravelHero({
   actions,
 }: AmaTravelHeroProps) {
   return (
-    <section id="top" className="mx-auto max-w-7xl px-8 pt-24 md:pt-32">
+    <section
+      id="top"
+      className="mx-auto max-w-7xl px-8 pb-10 pt-24 md:pb-0 md:pt-32"
+    >
       <div className="flex flex-col items-start">
         <CaseStudyTopNavigation currentSlug="travel-insurance-audit" />
 
@@ -81,11 +85,9 @@ export function AmaTravelHero({
           ))}
         </div>
 
-        <img
+        <ZoomableImage
           src={image}
           alt={title}
-          draggable={false}
-          onContextMenu={(event) => event.preventDefault()}
           className="mt-10 h-auto w-full rounded-xl object-contain md:mt-16 md:rounded-3xl"
         />
       </div>

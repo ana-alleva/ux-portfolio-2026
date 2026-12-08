@@ -1,3 +1,5 @@
+import { ZoomableImage } from "@/components/ui/ZoomableImage";
+
 type SolutionItem = {
   number: string;
   title: string;
@@ -17,7 +19,7 @@ export function AmaTravelSolution({
   items,
 }: AmaTravelSolutionProps) {
   return (
-    <section className="mx-auto max-w-7xl px-8 py-20 md:py-28">
+    <section className="mx-auto max-w-7xl px-8 py-10 md:py-28">
       <div>
         <h2 className="text-4xl leading-none text-white md:text-6xl">
           {title}
@@ -39,11 +41,9 @@ export function AmaTravelSolution({
             >
               <div className={imageFirst ? "" : "lg:order-2"}>
                 <div className="overflow-hidden rounded-2xl border border-border bg-card">
-                  <img
+                  <ZoomableImage
                     src={item.image}
                     alt={item.title}
-                    draggable={false}
-                    onContextMenu={(event) => event.preventDefault()}
                     className="h-auto w-full object-contain"
                   />
                 </div>

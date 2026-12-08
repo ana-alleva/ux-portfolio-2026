@@ -1,3 +1,5 @@
+import { ZoomableImage } from "@/components/ui/ZoomableImage";
+
 type AmaTravelContextProps = {
   badge: string;
   title: string;
@@ -17,7 +19,7 @@ export function AmaTravelContext({
   image,
 }: AmaTravelContextProps) {
   return (
-    <section className="mx-auto max-w-7xl px-8 py-20 md:py-28">
+    <section className="mx-auto max-w-7xl px-8 py-10 md:py-28">
       <div className="grid gap-10 lg:grid-cols-[1.5fr_0.5fr] lg:items-start">
         <div>
           <p className="text-xs uppercase tracking-[0.3em] text-pink-500">
@@ -44,11 +46,9 @@ export function AmaTravelContext({
         </div>
       </div>
 
-      <img
+      <ZoomableImage
         src={image}
         alt={title}
-        draggable={false}
-        onContextMenu={(event) => event.preventDefault()}
         className="mt-10 h-auto w-full rounded-xl object-contain md:mt-16 md:rounded-3xl"
       />
     </section>

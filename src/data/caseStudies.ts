@@ -1,5 +1,5 @@
 import atalaHero from "@/assets/atala/hero.png";
-import atalaResearch from "@/assets/atala/research.png";
+import atalaResearch from "@/assets/atala/research.webp";
 import atalaSolution1 from "@/assets/atala/solution-1.png";
 import atalaSolution2 from "@/assets/atala/solution-2.png";
 import atalaSolution3 from "@/assets/atala/solution-3.png";
@@ -24,6 +24,248 @@ import travelSolution2 from "@/assets/travel/solution-2.png";
 import travelSolution3 from "@/assets/travel/solution-3.png";
 
 export const caseStudies = [
+  {
+    slug: "atala-prism",
+
+    hero: {
+      badge: "Decentralized Identity",
+      title: "Atala PRISM",
+      description:
+        "Designing a connected digital credential ecosystem for issuing, receiving, managing, and verifying credentials across web, mobile, and browser experiences.",
+
+      image: atalaHero,
+      note: "The screens shown here are a self-initiated redesign. The product shipped in 2020 with an earlier interface, and another team later rebranded it. IOHK was not involved in this version.",
+      details: [
+        {
+          label: "Client",
+          value: "IOHK",
+        },
+        {
+          label: "Company",
+          value: "ATIX Labs",
+        },
+        {
+          label: "Role",
+          value: "Product Designer",
+        },
+        {
+          label: "Scope",
+          value: "Web App, Mobile App & Browser Wallet",
+        },
+      ],
+
+      actions: [
+        {
+          label: "View Live Demo",
+          href: "https://www.youtube.com/watch?v=8sDqtLcyxts&t=42s",
+          external: true,
+        },
+      ],
+    },
+
+    context: {
+      badge: "The Challenge",
+      title: "Making Digital Credentials Easier to Understand",
+      description:
+        "The product needed to support the creation, issuance, storage, presentation, and verification of different types of digital credentials. The challenge was to translate decentralized identity and KYC processes into interfaces that felt clear, trustworthy, and consistent.",
+
+      opportunity: {
+        title: "The opportunity",
+        description:
+          "Give institutions one place to create and issue credentials, and give people a clear way to receive and share them without having to understand the technology underneath.",
+      },
+
+      image: atalaResearch,
+    },
+
+    role: {
+      title: "My Role",
+      items: [
+        "Atala PRISM was a decentralized identity product created for IOHK. I joined the project through ATIX Labs and designed interfaces across three connected products: a management console for issuing authorities, a mobile wallet for credential holders, and a browser wallet for reviewing and verifying credentials.",
+        "I joined the project after the initial research phase. Working from the research and product requirements already defined by the team, I translated those findings into user flows and interfaces across the management console, mobile wallet, and browser wallet.",
+        "Turning early sketches into complete flows with the PM and PO",
+        "UX/UI design for the console, mobile wallet, and browser wallet",
+        "Front-end layout in React alongside developers",
+      ],
+    },
+
+    learnings: {
+      title: "What Guided the Interface",
+
+      tags: [
+        "Digital Identity",
+        "Credential Issuance",
+        "KYC",
+        "Cross-Platform Design",
+        "Trust",
+      ],
+
+      cards: [
+        {
+          number: "01",
+          label: "Guidance",
+          title: "Explain the Next Action",
+          description:
+            "Flows needed to communicate what was happening, what users needed to do, and the result of each decision.",
+        },
+        {
+          number: "02",
+          label: "Consistency",
+          title: "Create Cross-Platform Consistency",
+          description:
+            "Shared visual and interaction patterns connected the console, mobile wallet, and browser wallet.",
+        },
+        {
+          number: "03",
+          label: "Control",
+          title: "Balance Flexibility and Control",
+          description:
+            "Issuing authorities needed to customize credentials without turning the process into an overwhelming configuration experience.",
+        },
+      ],
+    },
+    designDecisions: [
+      {
+        number: "01",
+        title: "Complex Identity Flows",
+
+        problem:
+          "Issuers needed to customize credentials and assign them to groups of people, in a process that involved decentralized identity and KYC.",
+
+        decision:
+          "There was no existing console to build on. I designed the flows for customizing a credential and assigning it to a group of users.",
+
+        why: "Organize the tool around the issuer's task, not the technology behind it.",
+
+        image: atalaSolution1,
+
+        imageLabel: "Management Console",
+
+        takeaway: {
+          label: "Starting from zero",
+          description:
+            "With no earlier version to improve, I had to understand how issuing worked before deciding what belonged on each screen.",
+        },
+      },
+      {
+        number: "02",
+        title: "Three Connected Products",
+
+        problem:
+          "The management console, mobile wallet, and browser wallet needed to behave as one coherent ecosystem.",
+
+        decision:
+          "I designed the flows for all three products, following a credential from the console where it is issued to the wallet where it is kept. KYC was the hardest part of the mobile app.",
+
+        why: "A credential should be recognizable wherever it appears.",
+
+        image: atalaSolution2,
+
+        imageLabel: "Mobile Wallet",
+
+        takeaway: {
+          label: "One credential, three products",
+          description:
+            "Each product serves a different person, but they all handle the same credential. That gave me a shared starting point for the design.",
+        },
+      },
+      {
+        number: "03",
+        title: "Trust and Security",
+
+        problem:
+          "Sensitive identity actions needed to communicate control and clarity without overwhelming users with technical complexity.",
+
+        decision:
+          "I researched smart contracts before designing the browser wallet, then focused the interface on reviewing a credential request before acting on it.",
+
+        why: "People should know what they are approving before they approve it.",
+
+        image: atalaSolution3,
+
+        imageLabel: "Browser Wallet",
+
+        takeaway: {
+          label: "Clarity before approval",
+          description:
+            "I needed to understand the technical process well enough to decide what people had to see and what could stay in the background.",
+        },
+      },
+    ],
+    solutionOverview: {
+      title: "Designing Across the Credential Lifecycle",
+      description:
+        "I designed interfaces for the key moments of the credential lifecycle: creating and issuing credentials, receiving and managing them, and reviewing credential requests through a browser-based wallet.",
+
+      items: [
+        {
+          number: "01",
+          title: "Credential Creation and Customization",
+          description:
+            "I designed the web experience used by issuing authorities to create, manage, and personalize different types of digital credentials while keeping the configuration workflow structured and predictable.",
+          image: atalaSolution1,
+        },
+        {
+          number: "02",
+          title: "Receiving and Managing Credentials",
+          description:
+            "The mobile wallet enabled credential holders, including students, to complete identity-related steps, receive credentials, and manage them from a personal app.",
+          image: atalaSolution2,
+        },
+        {
+          number: "03",
+          title: "Reviewing Credential Requests",
+          description:
+            "The browser wallet helped users review credential requests and make informed decisions before approving or rejecting them.",
+          image: atalaSolution3,
+        },
+      ],
+    },
+    evaluation: {
+      title: "How the design was reviewed",
+
+      description:
+        "I worked through the flows with the PM and PO, and the PO left feedback directly in Figma. Building layouts in React with developers also kept the designs close to what we could ship. We didn't run usability tests, so today I would start by testing KYC and credential requests with first-time users.",
+
+      criteria: [
+        "Flow discussions with the PM and PO",
+        "PO feedback in Figma",
+        "Front-end work with developers",
+      ],
+    },
+    outcomes: {
+      title: "From Design to Production",
+
+      metrics: [
+        {
+          value: "3",
+          label: "Connected Products",
+        },
+        {
+          value: "Live",
+          label: "Released to Production",
+        },
+        {
+          value: "React",
+          label: "Component Collaboration",
+        },
+      ],
+
+      description:
+        "The product was released to production as a connected ecosystem spanning web, mobile, and browser experiences. The project strengthened my ability to work within a technically complex domain and collaborate closely with engineering. The mobile app launched on iOS and Android in mid-2020 and passed 5,000 downloads on Android. At the time, IOHK was running a pilot in Georgia to let employers verify graduate qualifications.",
+    },
+    validation: {
+      title: "What I took from the project",
+
+      paragraphs: [
+        "Understanding the domain is essential before simplifying a complex technical workflow.",
+        "Designing three products together made it easier to spot where the same credential needed to look and behave the same way.",
+        "Credential customization needs to balance organizational flexibility with a clear and controlled workflow.",
+        "Collaborating directly with developers connected design decisions with reusable React components.",
+      ],
+    },
+  },
+
   {
     slug: "travel-insurance-audit",
 
@@ -455,203 +697,6 @@ export const caseStudies = [
     },
   },
 
-  {
-    slug: "atala-prism",
-
-    hero: {
-      badge: "Decentralized Identity",
-      title: "Atala PRISM",
-      description:
-        "Designing a connected digital credential ecosystem for issuing, receiving, managing, and verifying credentials across web, mobile, and browser experiences.",
-
-      images: [atalaHero, atalaSolution2, atalaSolution3],
-
-      actions: [
-        {
-          label: "View Live Demo",
-          href: "https://www.youtube.com/watch?v=wemcgPA3IPQ",
-          external: true,
-        },
-      ],
-    },
-
-    overview: {
-      badge: "Overview",
-      title: "A Connected Credential Management Ecosystem",
-      description:
-        "Atala PRISM was a decentralized identity product created for IOHK. I joined the project through ATIX Labs and designed interfaces across three connected products: a management console for issuing authorities, a mobile wallet for credential holders, and a browser wallet for reviewing and verifying credentials.",
-
-      details: [
-        {
-          label: "Client",
-          value: "IOHK",
-        },
-        {
-          label: "Company",
-          value: "ATIX Labs",
-        },
-        {
-          label: "Role",
-          value: "Product Designer",
-        },
-        {
-          label: "Scope",
-          value: "Web App, Mobile App & Browser Wallet",
-        },
-      ],
-    },
-
-    challenge: {
-      badge: "The Challenge",
-
-      title: "Making Digital Credentials Easier to Understand",
-
-      description:
-        "The product needed to support the creation, issuance, storage, presentation, and verification of different types of digital credentials. The challenge was to translate decentralized identity and KYC processes into interfaces that felt clear, trustworthy, and consistent.",
-
-      cards: [
-        {
-          title: "Complex Identity Flows",
-          description:
-            "I needed to understand credential issuance, verification, decentralized identity, and KYC before translating them into usable product flows.",
-        },
-        {
-          title: "Three Connected Products",
-          description:
-            "The management console, mobile wallet, and browser wallet needed to behave as one coherent ecosystem.",
-        },
-        {
-          title: "Trust and Security",
-          description:
-            "Sensitive identity actions needed to communicate control and clarity without overwhelming users with technical complexity.",
-        },
-      ],
-    },
-
-    research: {
-      badge: "From Research to Design",
-
-      title: "Translating Research Into Product Flows",
-
-      description:
-        "I joined the project after the initial research phase. Working from the research and product requirements already defined by the team, I translated those findings into user flows and interfaces across the management console, mobile wallet, and browser wallet.",
-
-      metrics: [
-        {
-          value: "3",
-          label: "Connected Products",
-        },
-        {
-          value: "1",
-          label: "Product Designer",
-        },
-        {
-          value: "Web",
-          label: "Management Console",
-        },
-        {
-          value: "Mobile",
-          label: "Credential Wallet",
-        },
-      ],
-
-      image: atalaResearch,
-    },
-
-    insights: {
-      badge: "Key Design Principles",
-
-      title: "What Guided the Interface",
-
-      description:
-        "Because the underlying technology was complex, each screen needed to clearly explain the current state, the expected action, and what would happen next.",
-
-      cards: [
-        {
-          number: "01",
-          title: "Explain the Next Action",
-          description:
-            "Flows needed to communicate what was happening, what users needed to do, and the result of each decision.",
-        },
-        {
-          number: "02",
-          title: "Create Cross-Platform Consistency",
-          description:
-            "Shared visual and interaction patterns connected the console, mobile wallet, and browser wallet.",
-        },
-        {
-          number: "03",
-          title: "Balance Flexibility and Control",
-          description:
-            "Issuing authorities needed to customize credentials without turning the process into an overwhelming configuration experience.",
-        },
-      ],
-    },
-
-    solution: {
-      badge: "The Solution",
-
-      title: "Designing Across the Credential Lifecycle",
-
-      description:
-        "I designed interfaces for the key moments of the credential lifecycle: creating and issuing credentials, receiving and managing them, and reviewing credential requests through a browser-based wallet.",
-
-      features: [
-        {
-          eyebrow: "Management Console",
-          title: "Credential Creation and Customization",
-          description:
-            "I designed the web experience used by issuing authorities to create, manage, and personalize different types of digital credentials while keeping the configuration workflow structured and predictable.",
-          image: atalaSolution1,
-        },
-        {
-          eyebrow: "Mobile Wallet",
-          title: "Receiving and Managing Credentials",
-          description:
-            "The mobile wallet enabled credential holders, including students, to complete identity-related steps, receive credentials, and manage them from a personal app.",
-          image: atalaSolution2,
-        },
-        {
-          eyebrow: "Browser Wallet",
-          title: "Reviewing Credential Requests",
-          description:
-            "The browser wallet helped users review credential requests and make informed decisions before approving or rejecting them.",
-          image: atalaSolution3,
-        },
-      ],
-    },
-
-    results: {
-      badge: "Results & Learnings",
-
-      title: "From Design to Production",
-
-      description:
-        "The product was released to production as a connected ecosystem spanning web, mobile, and browser experiences. The project strengthened my ability to work within a technically complex domain and collaborate closely with engineering.",
-
-      metrics: [
-        {
-          value: "3",
-          label: "Connected Products",
-        },
-        {
-          value: "Live",
-          label: "Released to Production",
-        },
-        {
-          value: "React",
-          label: "Component Collaboration",
-        },
-      ],
-
-      learnings: [
-        "Understanding the domain is essential before simplifying a complex technical workflow.",
-        "Consistent interaction patterns help users move confidently across connected products.",
-        "Credential customization needs to balance organizational flexibility with a clear and controlled workflow.",
-        "Collaborating directly with developers connected design decisions with reusable React components.",
-      ],
-    },
-  },
   {
     slug: "cxd",
 

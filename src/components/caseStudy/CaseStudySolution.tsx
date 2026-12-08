@@ -1,4 +1,5 @@
 import { Badge } from "@/components/ui/badge";
+import { ZoomableImage } from "@/components/ui/ZoomableImage";
 
 type SolutionFeature = {
   eyebrow: string;
@@ -21,7 +22,7 @@ export function CaseStudySolution({
   features,
 }: CaseStudySolutionProps) {
   return (
-    <section className="border-b border-border pt-4 md:py-20 lg:py-28">
+    <section className="border-b border-border py-10 md:py-20 lg:py-28">
       <Badge variant="outline">{badge}</Badge>
 
       <h2 className="mt-6 max-w-4xl text-4xl leading-none text-white md:text-6xl">
@@ -52,12 +53,10 @@ export function CaseStudySolution({
               </p>
             </div>
 
-            <img
+            <ZoomableImage
               src={feature.image}
               alt={feature.title}
-              draggable={false}
-              onContextMenu={(event) => event.preventDefault()}
-              className="pointer-events-none h-auto w-full select-none rounded-3xl border border-zinc-800 object-contain"
+              className="h-auto w-full select-none rounded-3xl border border-zinc-800 object-contain"
             />
           </article>
         ))}
