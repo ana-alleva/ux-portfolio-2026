@@ -1,5 +1,5 @@
 export const heroData = {
-  badge: "UX/UI Designer | React Collaborator",
+  badge: "Senior Product Designer | React Collaborator",
   title: "Complex SaaS made simple",
   titleHighlight: "simple",
   description:

@@ -29,6 +29,7 @@ export function Experience() {
               role={job.role}
               company={job.company}
               description={job.description}
+              metrics={job.metrics}
             />
           ))}
         </div>
