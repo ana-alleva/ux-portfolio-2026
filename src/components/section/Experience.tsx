@@ -4,12 +4,15 @@ import { experienceData } from "@/data/experience";
 
 export function Experience() {
   return (
-    <section id="experience" className="px-8">
+    <section
+      id="experience"
+      className="scroll-mt-28 px-6 py-14 md:px-8 md:py-20"
+    >
       <div className="mx-auto max-w-7xl">
-        <Badge>{experienceData.badge}</Badge>
+        <Badge variant="outline">{experienceData.badge}</Badge>
 
         <div className="mt-6">
-          <h2 className="mt-6 max-w-4xl text-3xl leading-none text-white md:text-5xl">
+          <h2 className="mt-6 max-w-4xl text-4xl leading-none tracking-tight text-white md:text-6xl">
             {experienceData.title}
           </h2>
 
@@ -18,7 +21,7 @@ export function Experience() {
           </p>
         </div>
 
-        <div className="mt-20">
+        <div className="mt-14">
           {experienceData.jobs.map((job) => (
             <ExperienceItem
               key={job.company}
