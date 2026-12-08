@@ -21,7 +21,7 @@ export const featuredProjectsData = {
       image: atalaHero,
       problem: "Complex credential workflows",
       role: "Product Design + UX Flows",
-      outcome: "Product discovery",
+      outcome: "5,000+ Android downloads",
     },
     {
       id: "02",
@@ -33,7 +33,7 @@ export const featuredProjectsData = {
       image: travelHero,
       problem: "Plan comparison friction",
       role: "UX Research + Audit",
-      outcome: "Redesign proposal",
+      outcome: "7 → 4 steps proposed",
     },
     {
       id: "03",
@@ -45,7 +45,7 @@ export const featuredProjectsData = {
       image: airforceHero,
       problem: "Fragmented recruiting workflows",
       role: "Product & Visual Design",
-      outcome: "Product discovery",
+      outcome: "~10 core workflows",
     },
     {
       id: "04",

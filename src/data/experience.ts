@@ -27,7 +27,7 @@ export const experienceData = {
       description:
         "Led discovery and UX research on a low-converting travel insurance journey. Traced the drop in completed purchases to technical language and a long flow, and proposed a shorter flow with side-by-side plan comparison, presented to stakeholders.",
       metrics: [
-        { value: "20%", label: "Drop in completed purchases found" },
+        { value: "20%", label: "Drop in completed purchases investigated" },
         { value: "7 → 4", label: "Steps in the proposed flow" },
       ],
     },
@@ -36,8 +36,8 @@ export const experienceData = {
       role: "Full Stack UX/UI Designer",
       company: "Renaiss • Contract",
       description:
-        "Led end-to-end design of an AI-powered HR platform from discovery, covering candidates, applications, contracts and documents. Created a light/dark Design System from scratch and built React layouts directly with developers.",
-      metrics: [{ value: "~10", label: "Core workflows designed end to end" }],
+        "Designed the UX flows and visual system for an AI-powered recruiting workspace in a three-person design team, turning research findings into polished interfaces for candidates, applications, contracts and documents. Created a light/dark Design System from scratch and built React layouts directly with developers.",
+      metrics: [{ value: "~10", label: "Core workflows designed" }],
     },
     {
       years: "Jul 2022 — Mar 2023",
@@ -54,7 +54,7 @@ export const experienceData = {
         "Helped launch Atala PRISM, IOHK's decentralized identity platform, to production on web, iOS/Android and browser wallet, and created its Design System from scratch. At Globant, turned Web3 interoperability concepts into user flows for Milkomeda, in the Cardano ecosystem.",
       metrics: [
         { value: "~25", label: "Core user flows across 3 products" },
-        { value: "5", label: "Designers on the team" },
+        { value: "5,000+", label: "Android downloads" },
       ],
     },
   ],
