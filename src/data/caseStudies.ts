@@ -112,7 +112,7 @@ export const caseStudies = [
           label: "Consistency",
           title: "One Credential, Three Products",
           description:
-            "A university issues a degree in the console, a student keeps it in the mobile wallet, and an employer reviews it through the browser wallet. The credential kept the same structure and visual identity in all three, so each person recognized it as the same degree.",
+            "A university issues a degree in the console, a student keeps it in the mobile wallet, and an employer reviews it through the browser wallet. Three different people handle the same degree, and each one needed to trust they were looking at the same thing.",
         },
         {
           number: "03",
@@ -134,7 +134,7 @@ export const caseStudies = [
         decision:
           "Issuers started from a credential template and filled in a form next to it. As they typed, the template completed itself, so they could see the credential take shape before issuing it to a group. A blank editor would have allowed more freedom, but the template kept every credential consistent and made mistakes visible before anything was issued.",
 
-        why: "Organize the tool around the issuer's task, not the technology behind it.",
+        why: "Issuers should see exactly what a student will receive before they send it.",
 
         image: atalaSolution1,
 
@@ -154,7 +154,7 @@ export const caseStudies = [
           "The management console, mobile wallet, and browser wallet needed to behave as one coherent ecosystem.",
 
         decision:
-          "I designed the flows for all three products, following a credential from the console where it is issued to the wallet where it is kept.",
+          "I designed one credential card and reused it in the console, the mobile wallet and the browser wallet, with the same fields in the same order.",
 
         why: "A credential should be recognizable wherever it appears.",
 
@@ -228,7 +228,7 @@ export const caseStudies = [
       title: "What I took from the project",
 
       paragraphs: [
-        "Understanding the domain is essential before simplifying a complex technical workflow.",
+        "I couldn't simplify issuing a credential until I understood what made it irreversible.",
         "Designing three products together made it easier to spot where the same credential needed to look and behave the same way.",
       ],
     },
