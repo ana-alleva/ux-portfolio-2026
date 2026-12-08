@@ -112,14 +112,14 @@ export const caseStudies = [
           label: "Consistency",
           title: "One Credential, Three Products",
           description:
-            "A university issues a degree in the console, a student keeps it in the mobile wallet, and an employer reviews it through the browser wallet. Three different people handle the same degree, and each one needed to trust they were looking at the same thing.",
+            "A university issues a degree in the console and a student keeps it in the mobile wallet. The same credential moves across three products, and each person who handles it needs to trust they are looking at the same thing.",
         },
         {
           number: "03",
           label: "Control",
           title: "Review Before Anything Is Final",
           description:
-            "Issuing or sharing a credential can't be undone. Issuers reviewed a credential before issuing it to a group, and holders saw exactly what was being requested before approving.",
+            "A mistake in an issued credential meant revoking it and issuing it again for a whole group. So I added a review step before issuing: issuers checked the credential before sending it.",
         },
       ],
     },
@@ -154,7 +154,7 @@ export const caseStudies = [
           "The management console, mobile wallet, and browser wallet needed to behave as one coherent ecosystem.",
 
         decision:
-          "I designed one credential card and reused it in the console, the mobile wallet and the browser wallet, with the same fields in the same order.",
+          "I designed the flows for all three products, following a credential from the console where it is issued to the wallet where it is kept.",
 
         why: "A credential should be recognizable wherever it appears.",
 
@@ -176,9 +176,9 @@ export const caseStudies = [
           "Sensitive identity actions needed to communicate control and clarity without overwhelming users with technical complexity.",
 
         decision:
-          "I researched smart contracts before designing the browser wallet, then focused the interface on reviewing a credential request before acting on it.",
+          "I researched smart contracts before designing the browser wallet, where credentials appeared as cards that could be sent or revoked. I focused the interface on making each credential clear before acting on it.",
 
-        why: "People should know what they are approving before they approve it.",
+        why: "People should know exactly which credential they are sending or revoking before they act.",
 
         image: atalaSolution3,
 
@@ -228,7 +228,7 @@ export const caseStudies = [
       title: "What I took from the project",
 
       paragraphs: [
-        "I couldn't simplify issuing a credential until I understood what made it irreversible.",
+        "I couldn't simplify issuing a credential until I understood how it moved between the people who issue, keep and use it.",
         "Designing three products together made it easier to spot where the same credential needed to look and behave the same way.",
       ],
     },
