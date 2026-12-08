@@ -81,7 +81,6 @@ export const caseStudies = [
     role: {
       title: "My Role",
       items: [
-        "Atala PRISM was a decentralized identity product created for IOHK. I joined the project through ATIX Labs and designed interfaces across three connected products: a management console for issuing authorities, a mobile wallet for credential holders, and a browser wallet for reviewing and verifying credentials.",
         "I joined the project after the initial research phase. Working from the research and product requirements already defined by the team, I translated those findings into user flows and interfaces across the management console, mobile wallet, and browser wallet.",
         "Turning early sketches into complete flows with the PM and PO",
         "UX/UI design for the console, mobile wallet, and browser wallet",
@@ -133,7 +132,7 @@ export const caseStudies = [
           "Issuers needed to customize credentials and assign them to groups of people, in a process that involved decentralized identity and KYC.",
 
         decision:
-          "Issuers started from a template instead of a blank form, and saw a preview of the credential as the student would receive it before issuing. Templates limited how much they could customize, but made issuing to a whole group faster and harder to get wrong.",
+          "Issuers started from a credential template and filled in a form next to it. As they typed, the template completed itself, so they could see the credential take shape before issuing it to a group. A blank editor would have allowed more freedom, but the template kept every credential consistent and made mistakes visible before anything was issued.",
 
         why: "Organize the tool around the issuer's task, not the technology behind it.",
 
@@ -155,7 +154,7 @@ export const caseStudies = [
           "The management console, mobile wallet, and browser wallet needed to behave as one coherent ecosystem.",
 
         decision:
-          "I designed the flows for all three products, following a credential from the console where it is issued to the wallet where it is kept. Identity verification was the hardest part of the mobile app: people were asked for sensitive documents inside a new kind of app, and any blurry photo or unclear status could end the process. I focused on explaining why each step was needed and what would happen next.",
+          "I designed the flows for all three products, following a credential from the console where it is issued to the wallet where it is kept.",
 
         why: "A credential should be recognizable wherever it appears.",
 
@@ -192,35 +191,6 @@ export const caseStudies = [
         },
       },
     ],
-    solutionOverview: {
-      title: "Designing Across the Credential Lifecycle",
-      description:
-        "I designed interfaces for the key moments of the credential lifecycle: creating and issuing credentials, receiving and managing them, and reviewing credential requests through a browser-based wallet.",
-
-      items: [
-        {
-          number: "01",
-          title: "Credential Creation and Customization",
-          description:
-            "I designed the web experience used by issuing authorities to create, manage, and personalize different types of digital credentials while keeping the configuration workflow structured and predictable.",
-          image: atalaSolution1,
-        },
-        {
-          number: "02",
-          title: "Receiving and Managing Credentials",
-          description:
-            "The mobile wallet enabled credential holders, including students, to complete identity-related steps, receive credentials, and manage them from a personal app.",
-          image: atalaSolution2,
-        },
-        {
-          number: "03",
-          title: "Reviewing Credential Requests",
-          description:
-            "The browser wallet helped users review credential requests and make informed decisions before approving or rejecting them.",
-          image: atalaSolution3,
-        },
-      ],
-    },
     evaluation: {
       title: "How the design was reviewed",
 
@@ -252,7 +222,7 @@ export const caseStudies = [
       ],
 
       description:
-        "The product was released to production as a connected ecosystem spanning web, mobile, and browser experiences. The project strengthened my ability to work within a technically complex domain and collaborate closely with engineering. The mobile app launched on iOS and Android in mid-2020 and passed 5,000 downloads on Android. At the time, IOHK was running a pilot in Georgia to let employers verify graduate qualifications.",
+        "The product was released to production as a connected ecosystem spanning web, mobile, and browser experiences. The mobile app launched on iOS and Android in mid-2020 and passed 5,000 downloads on Android. At the time, IOHK was running a pilot in Georgia to let employers verify graduate qualifications.",
     },
     validation: {
       title: "What I took from the project",
@@ -260,8 +230,6 @@ export const caseStudies = [
       paragraphs: [
         "Understanding the domain is essential before simplifying a complex technical workflow.",
         "Designing three products together made it easier to spot where the same credential needed to look and behave the same way.",
-        "Credential customization needs to balance organizational flexibility with a clear and controlled workflow.",
-        "Collaborating directly with developers connected design decisions with reusable React components.",
       ],
     },
   },
@@ -437,35 +405,6 @@ export const caseStudies = [
         },
       },
     ],
-    solutionOverview: {
-      title: "The solution",
-      description:
-        "A clearer path from exploration to confident selection. The resulting direction connects three parts of the experience that previously required too much interpretation: finding the right insurance product, understanding what it offers, and choosing between plans.",
-
-      items: [
-        {
-          number: "01",
-          title: "Earlier access to relevant plans",
-          description:
-            "A more direct insurance entry experience brings trip details and plan discovery closer together, reducing unnecessary steps before users can evaluate their options.",
-          image: travelSolution1,
-        },
-        {
-          number: "02",
-          title: "Plans designed to be compared",
-          description:
-            "Consistent cards align price, coverage, benefits, and actions so users can scan horizontally instead of reconstructing differences from separate views.",
-          image: travelSolution2,
-        },
-        {
-          number: "03",
-          title: "Coverage explained in context",
-          description:
-            "Product information is reorganized around the questions users need answered: what is covered, why it matters, and which option fits their trip.",
-          image: travelSolution3,
-        },
-      ],
-    },
     evaluation: {
       title: "How I evaluated the solution",
 
@@ -509,7 +448,7 @@ export const caseStudies = [
       paragraphs: [
         "The next step would be usability testing the redesigned quote and comparison flow with travelers, focusing on whether people can reach a relevant plan faster, explain the differences between options, recover from input errors, and choose coverage with greater confidence.",
 
-        "Complex products don't always need less information. They need better decisions. This project reinforced that reducing cognitive load isn't simply about removing content. In high-consideration products like insurance, hierarchy, comparison, timing, and context determine whether information feels useful or overwhelming.",
+        "In high-consideration products like insurance, hierarchy, comparison, timing, and context determine whether information feels useful or overwhelming.",
       ],
     },
   },
