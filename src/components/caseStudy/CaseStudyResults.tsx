@@ -48,7 +48,7 @@ export function CaseStudyResults({
       </div>
 
       {/* Learnings */}
-      <div className="mt-20 rounded-3xl border border-border bg-card p-10">
+      <div className="mt-12 md:mt-20 md:rounded-3xl md:border md:border-border md:bg-card md:p-10">
         <h3 className="text-3xl text-white">Key Learnings</h3>
 
         <ul className="mt-8 space-y-5">
