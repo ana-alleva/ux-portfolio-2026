@@ -1,3 +1,5 @@
+import { ZoomableImage } from "@/components/ui/ZoomableImage";
+
 type AtalaContextProps = {
   badge: string;
   title: string;
@@ -44,11 +46,9 @@ export function AtalaContext({
         </div>
       </div>
 
-      <img
+      <ZoomableImage
         src={image}
         alt={title}
-        draggable={false}
-        onContextMenu={(event) => event.preventDefault()}
         className="mt-10 h-auto w-full rounded-xl object-contain md:mt-16 md:rounded-3xl"
       />
     </section>

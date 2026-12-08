@@ -1,4 +1,5 @@
 import { Badge } from "@/components/ui/badge";
+import { ZoomableImage } from "@/components/ui/ZoomableImage";
 
 type Metric = {
   value: string;
@@ -44,11 +45,9 @@ export function CaseStudyResearch({
         </div>
       </div>
 
-      <img
+      <ZoomableImage
         src={image}
         alt={title}
-        draggable={false}
-        onContextMenu={(e) => e.preventDefault()}
         className="mt-16 block h-auto max-h-none w-full max-w-full rounded-2xl object-contain md:rounded-3xl border-1 border-zinc-800"
       />
     </section>

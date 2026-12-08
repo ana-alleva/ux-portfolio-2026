@@ -1,3 +1,5 @@
+import { ZoomableImage } from "@/components/ui/ZoomableImage";
+
 type DesignDecision = {
   number: string;
   title: string;
@@ -16,9 +18,7 @@ type AtalaDesignDecisionsProps = {
   decisions: DesignDecision[];
 };
 
-export function AtalaDesignDecisions({
-  decisions,
-}: AtalaDesignDecisionsProps) {
+export function AtalaDesignDecisions({ decisions }: AtalaDesignDecisionsProps) {
   return (
     <section className="mx-auto max-w-7xl px-8 py-10 md:py-0">
       {/* sacaste el py28 y p20 */}
@@ -70,11 +70,9 @@ export function AtalaDesignDecisions({
               </div>
 
               <div className="flex min-h-auto md:min-h-80 items-center justify-center overflow-hidden rounded-2xl border border-border bg-background">
-                <img
+                <ZoomableImage
                   src={item.image}
                   alt={item.imageLabel}
-                  draggable={false}
-                  onContextMenu={(event) => event.preventDefault()}
                   className="h-full w-full object-contain"
                 />
               </div>

@@ -1,4 +1,5 @@
 import { Badge } from "@/components/ui/badge";
+import { ZoomableImage } from "@/components/ui/ZoomableImage";
 
 type SolutionFeature = {
   eyebrow: string;
@@ -52,12 +53,10 @@ export function CaseStudySolution({
               </p>
             </div>
 
-            <img
+            <ZoomableImage
               src={feature.image}
               alt={feature.title}
-              draggable={false}
-              onContextMenu={(event) => event.preventDefault()}
-              className="pointer-events-none h-auto w-full select-none rounded-3xl border border-zinc-800 object-contain"
+              className="h-auto w-full select-none rounded-3xl border border-zinc-800 object-contain"
             />
           </article>
         ))}

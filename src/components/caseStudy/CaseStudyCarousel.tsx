@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
+import { ZoomableImage } from "@/components/ui/ZoomableImage";
 
 type CaseStudyCarouselProps = {
   images: string[];
@@ -23,11 +24,9 @@ export function CaseStudyCarousel({ images, title }: CaseStudyCarouselProps) {
 
   return (
     <div className="group relative mt-8 overflow-hidden rounded-xl border border-zinc-800 md:mt-20 md:rounded-3xl">
-      <img
+      <ZoomableImage
         src={images[currentIndex]}
         alt={`${title} — image ${currentIndex + 1}`}
-        draggable={false}
-        onContextMenu={(event) => event.preventDefault()}
         className="h-auto w-full object-contain"
       />
 

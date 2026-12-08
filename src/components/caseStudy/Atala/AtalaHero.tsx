@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { CaseStudyTopNavigation } from "@/components/caseStudy/CaseStudyTopNavigation";
 import { ExternalLink } from "lucide-react";
+import { ZoomableImage } from "@/components/ui/ZoomableImage";
 
 type HeroDetail = {
   label: string;
@@ -86,11 +87,9 @@ export function AtalaHero({
           ))}
         </div>
 
-        <img
+        <ZoomableImage
           src={image}
           alt={title}
-          draggable={false}
-          onContextMenu={(event) => event.preventDefault()}
           className="mt-10 h-auto w-full rounded-xl object-contain md:mt-16 md:rounded-3xl"
         />
 

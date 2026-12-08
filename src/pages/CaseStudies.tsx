@@ -16,6 +16,7 @@ import { AmaTravelCaseStudy } from "@/components/caseStudy/AmaTravelCaseStudy";
 import { AtalaCaseStudy } from "@/components/caseStudy/AtalaCaseStudy";
 import { CaseStudyCarousel } from "@/components/caseStudy/CaseStudyCarousel";
 import { CaseStudyTopNavigation } from "@/components/caseStudy/CaseStudyTopNavigation";
+import { ZoomableImage } from "@/components/ui/ZoomableImage";
 
 type HeroAction = {
   label: string;
@@ -115,11 +116,9 @@ export function CaseStudy() {
             title={caseStudy.hero.title}
           />
         ) : (
-          <img
+          <ZoomableImage
             src={caseStudy.hero.image}
             alt={caseStudy.hero.title}
-            draggable={false}
-            onContextMenu={(event) => event.preventDefault()}
             className="mt-8 h-auto w-full rounded-xl object-contain md:mt-20 md:rounded-3xl"
           />
         )}

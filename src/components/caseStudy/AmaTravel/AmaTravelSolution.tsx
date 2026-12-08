@@ -1,3 +1,5 @@
+import { ZoomableImage } from "@/components/ui/ZoomableImage";
+
 type SolutionItem = {
   number: string;
   title: string;
@@ -39,11 +41,9 @@ export function AmaTravelSolution({
             >
               <div className={imageFirst ? "" : "lg:order-2"}>
                 <div className="overflow-hidden rounded-2xl border border-border bg-card">
-                  <img
+                  <ZoomableImage
                     src={item.image}
                     alt={item.title}
-                    draggable={false}
-                    onContextMenu={(event) => event.preventDefault()}
                     className="h-auto w-full object-contain"
                   />
                 </div>
