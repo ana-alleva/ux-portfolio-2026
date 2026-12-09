@@ -25,7 +25,10 @@ export function Hero() {
       <div className="mx-auto grid w-full max-w-7xl grid-cols-1 items-center gap-14 xl:grid-cols-[0.95fr_1.05fr] xl:gap-12">
         {/* LEFT */}
         <div className="w-full min-w-0">
-          <div className="inline-flex items-center gap-3 rounded-full border border-white/10 bg-white/5 py-1.5 pl-1.5 pr-4 backdrop-blur">
+          <div
+            id="hero-identity"
+            className="inline-flex items-center gap-3 rounded-full border border-white/10 bg-white/5 py-1.5 pl-1.5 pr-4 backdrop-blur"
+          >
             <img
               src={avatar}
               alt={navData.title}

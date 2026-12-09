@@ -81,7 +81,6 @@ export const caseStudies = [
     role: {
       title: "My Role",
       items: [
-        "Atala PRISM was a decentralized identity product created for IOHK. I joined the project through ATIX Labs and designed interfaces across three connected products: a management console for issuing authorities, a mobile wallet for credential holders, and a browser wallet for reviewing and verifying credentials.",
         "I joined the project after the initial research phase. Working from the research and product requirements already defined by the team, I translated those findings into user flows and interfaces across the management console, mobile wallet, and browser wallet.",
         "Turning early sketches into complete flows with the PM and PO",
         "UX/UI design for the console, mobile wallet, and browser wallet",
@@ -104,23 +103,23 @@ export const caseStudies = [
         {
           number: "01",
           label: "Guidance",
-          title: "Explain the Next Action",
+          title: "Say Why Before Asking",
           description:
-            "Flows needed to communicate what was happening, what users needed to do, and the result of each decision.",
+            "Holders were asked for sensitive documents inside a new kind of app. Every verification step explained why the data was needed and what would happen next, so a blurry photo or a pending status didn't feel like a dead end.",
         },
         {
           number: "02",
           label: "Consistency",
-          title: "Create Cross-Platform Consistency",
+          title: "One Credential, Three Products",
           description:
-            "Shared visual and interaction patterns connected the console, mobile wallet, and browser wallet.",
+            "A university issues a degree in the console and a student keeps it in the mobile wallet. The same credential moves across three products, and each person who handles it needs to trust they are looking at the same thing.",
         },
         {
           number: "03",
           label: "Control",
-          title: "Balance Flexibility and Control",
+          title: "Review Before Anything Is Final",
           description:
-            "Issuing authorities needed to customize credentials without turning the process into an overwhelming configuration experience.",
+            "A mistake in an issued credential meant revoking it and issuing it again for a whole group. So I added a review step before issuing: issuers checked the credential before sending it.",
         },
       ],
     },
@@ -133,9 +132,9 @@ export const caseStudies = [
           "Issuers needed to customize credentials and assign them to groups of people, in a process that involved decentralized identity and KYC.",
 
         decision:
-          "There was no existing console to build on. I designed the flows for customizing a credential and assigning it to a group of users.",
+          "Issuers started from a credential template and filled in a form next to it. As they typed, the template completed itself, so they could see the credential take shape before issuing it to a group. A blank editor would have allowed more freedom, but the template kept every credential consistent and made mistakes visible before anything was issued.",
 
-        why: "Organize the tool around the issuer's task, not the technology behind it.",
+        why: "Issuers should see exactly what a student will receive before they send it.",
 
         image: atalaSolution1,
 
@@ -155,7 +154,7 @@ export const caseStudies = [
           "The management console, mobile wallet, and browser wallet needed to behave as one coherent ecosystem.",
 
         decision:
-          "I designed the flows for all three products, following a credential from the console where it is issued to the wallet where it is kept. KYC was the hardest part of the mobile app.",
+          "I designed the flows for all three products, following a credential from the console where it is issued to the wallet where it is kept.",
 
         why: "A credential should be recognizable wherever it appears.",
 
@@ -177,9 +176,9 @@ export const caseStudies = [
           "Sensitive identity actions needed to communicate control and clarity without overwhelming users with technical complexity.",
 
         decision:
-          "I researched smart contracts before designing the browser wallet, then focused the interface on reviewing a credential request before acting on it.",
+          "I researched smart contracts before designing the browser wallet, where credentials appeared as cards that could be sent or revoked. I focused the interface on making each credential clear before acting on it.",
 
-        why: "People should know what they are approving before they approve it.",
+        why: "People should know exactly which credential they are sending or revoking before they act.",
 
         image: atalaSolution3,
 
@@ -192,35 +191,6 @@ export const caseStudies = [
         },
       },
     ],
-    solutionOverview: {
-      title: "Designing Across the Credential Lifecycle",
-      description:
-        "I designed interfaces for the key moments of the credential lifecycle: creating and issuing credentials, receiving and managing them, and reviewing credential requests through a browser-based wallet.",
-
-      items: [
-        {
-          number: "01",
-          title: "Credential Creation and Customization",
-          description:
-            "I designed the web experience used by issuing authorities to create, manage, and personalize different types of digital credentials while keeping the configuration workflow structured and predictable.",
-          image: atalaSolution1,
-        },
-        {
-          number: "02",
-          title: "Receiving and Managing Credentials",
-          description:
-            "The mobile wallet enabled credential holders, including students, to complete identity-related steps, receive credentials, and manage them from a personal app.",
-          image: atalaSolution2,
-        },
-        {
-          number: "03",
-          title: "Reviewing Credential Requests",
-          description:
-            "The browser wallet helped users review credential requests and make informed decisions before approving or rejecting them.",
-          image: atalaSolution3,
-        },
-      ],
-    },
     evaluation: {
       title: "How the design was reviewed",
 
@@ -238,30 +208,28 @@ export const caseStudies = [
 
       metrics: [
         {
+          value: "5,000+",
+          label: "Android Downloads",
+        },
+        {
+          value: "~25",
+          label: "Core Flows",
+        },
+        {
           value: "3",
           label: "Connected Products",
-        },
-        {
-          value: "Live",
-          label: "Released to Production",
-        },
-        {
-          value: "React",
-          label: "Component Collaboration",
         },
       ],
 
       description:
-        "The product was released to production as a connected ecosystem spanning web, mobile, and browser experiences. The project strengthened my ability to work within a technically complex domain and collaborate closely with engineering. The mobile app launched on iOS and Android in mid-2020 and passed 5,000 downloads on Android. At the time, IOHK was running a pilot in Georgia to let employers verify graduate qualifications.",
+        "The product was released to production as a connected ecosystem spanning web, mobile, and browser experiences. The mobile app launched on iOS and Android in mid-2020 and passed 5,000 downloads on Android. At the time, IOHK was running a pilot in Georgia to let employers verify graduate qualifications.",
     },
     validation: {
       title: "What I took from the project",
 
       paragraphs: [
-        "Understanding the domain is essential before simplifying a complex technical workflow.",
+        "I couldn't simplify issuing a credential until I understood how it moved between the people who issue, keep and use it.",
         "Designing three products together made it easier to spot where the same credential needed to look and behave the same way.",
-        "Credential customization needs to balance organizational flexibility with a clear and controlled workflow.",
-        "Collaborating directly with developers connected design decisions with reusable React components.",
       ],
     },
   },
@@ -273,8 +241,13 @@ export const caseStudies = [
       badge: "Travel Insurance",
       title: "Making Travel Insurance Easier to Understand and Compare",
       description:
-        "I reviewed the travel insurance journey to understand where people get confused, hesitate, or abandon the purchase.",
+        "I audited AMA's travel insurance journey against 3 competitors (Allianz, Assist Card and InsureMyTrip) across 5 criteria: navigation, language, visual design, cognitive load, and trust.",
 
+      highlight: {
+        value: "20%",
+        label:
+          "drop in completed purchases, reported by the Product Owner. My job was to find out why and propose a fix.",
+      },
       image: travelHero,
       details: [
         {
@@ -346,7 +319,7 @@ export const caseStudies = [
           label: "Speed",
           title: "Too much effort before value",
           description:
-            "AMA required seven steps before reaching a quote, while the benchmarked competitors surfaced pricing through much shorter entry flows.",
+            "AMA required 7 steps before showing a price. All 3 competitors showed it in 1. AMA's pages loaded fastest (2s vs 10–15s), so the problem wasn't speed, it was the number of steps.",
         },
         {
           number: "02",
@@ -360,7 +333,7 @@ export const caseStudies = [
           label: "Clarity",
           title: "The problem wasn’t simply the amount of information",
           description:
-            "AMA used a similar number of inputs to some competitors, but unclear grouping and validation made the experience feel more demanding.",
+            "AMA asked for 6 fields, the same as Allianz, but scored 3/5 on section clarity vs 5/5 for every competitor. Errors appeared late, far from the field, and duplicated at the top of the page.",
         },
       ],
     },
@@ -417,7 +390,7 @@ export const caseStudies = [
           "The purchase experience asked users to commit without providing enough reassurance around payment security, pricing transparency, and purchase protection.",
 
         decision:
-          "I benchmarked high-consideration checkout experiences to identify trust patterns that could strengthen the insurance purchase flow.",
+          "I prioritized four trust cues found across competitors: visible security statements, recognizable payment logos, a transparent price summary and refund guarantees. I left out social proof, because it didn't help people understand coverage.",
 
         why: "At the point of payment, reducing perceived risk is as important as explaining the product clearly.",
 
@@ -432,35 +405,6 @@ export const caseStudies = [
         },
       },
     ],
-    solutionOverview: {
-      title: "The solution",
-      description:
-        "A clearer path from exploration to confident selection. The resulting direction connects three parts of the experience that previously required too much interpretation: finding the right insurance product, understanding what it offers, and choosing between plans.",
-
-      items: [
-        {
-          number: "01",
-          title: "Earlier access to relevant plans",
-          description:
-            "A more direct insurance entry experience brings trip details and plan discovery closer together, reducing unnecessary steps before users can evaluate their options.",
-          image: travelSolution1,
-        },
-        {
-          number: "02",
-          title: "Plans designed to be compared",
-          description:
-            "Consistent cards align price, coverage, benefits, and actions so users can scan horizontally instead of reconstructing differences from separate views.",
-          image: travelSolution2,
-        },
-        {
-          number: "03",
-          title: "Coverage explained in context",
-          description:
-            "Product information is reorganized around the questions users need answered: what is covered, why it matters, and which option fits their trip.",
-          image: travelSolution3,
-        },
-      ],
-    },
     evaluation: {
       title: "How I evaluated the solution",
 
@@ -479,24 +423,24 @@ export const caseStudies = [
       metrics: [
         {
           value: "7 → 4",
-          label: "Proposed quote-flow steps",
+          label: "Proposed steps",
         },
         {
-          value: "Earlier",
-          label: "Price visibility",
+          value: "3",
+          label: "Competitors benchmarked",
         },
         {
-          value: "Side-by-side",
-          label: "Plan comparison",
+          value: "5",
+          label: "Evaluation criteria",
         },
         {
-          value: "Clearer",
-          label: "Decision guidance",
+          value: "1",
+          label: "Step to price in all competitors",
         },
       ],
 
       description:
-        "The redesign direction addresses the major opportunities identified in the audit: shorten the path to a quote, surface price earlier, standardize plan comparison, strengthen visual decision cues, improve navigation, and reduce unnecessary cognitive load.",
+        "The redesign direction addresses the major opportunities identified in the audit: shorten the path to a quote, surface price earlier, standardize plan comparison, strengthen visual decision cues, improve navigation, and reduce unnecessary cognitive load. Stakeholders approved the analysis and the recommendations. The redesign was put on hold until the team could estimate the development cost.",
     },
     validation: {
       title: "What I’d validate next",
@@ -504,7 +448,7 @@ export const caseStudies = [
       paragraphs: [
         "The next step would be usability testing the redesigned quote and comparison flow with travelers, focusing on whether people can reach a relevant plan faster, explain the differences between options, recover from input errors, and choose coverage with greater confidence.",
 
-        "Complex products don't always need less information. They need better decisions. This project reinforced that reducing cognitive load isn't simply about removing content. In high-consideration products like insurance, hierarchy, comparison, timing, and context determine whether information feels useful or overwhelming.",
+        "In high-consideration products like insurance, hierarchy, comparison, timing, and context determine whether information feels useful or overwhelming.",
       ],
     },
   },
@@ -654,7 +598,7 @@ export const caseStudies = [
           eyebrow: "AI Conversation",
           title: "Designing Tools for AI-Assisted Tasks",
           description:
-            "I designed a command panel that gave recruiters quick access to AI-assisted actions such as extracting text, searching information, analyzing files, and generating content within the same workspace.",
+            'Chat made information easier to reach, but harder to discover: an empty input doesn\'t tell you what you can ask. To fix that, we added slash commands: typing "/" opens a command panel with the available AI actions, such as extracting text, searching information, analyzing files and generating content. People could see what was possible without guessing the right prompt. The tradeoff we accepted: comparing many candidates side by side is still easier in a table, so chat worked best for retrieving and generating, not for scanning.',
           image: aiforceSolution2,
         },
         {
@@ -675,16 +619,12 @@ export const caseStudies = [
 
       metrics: [
         {
-          value: "AI",
-          label: "Product",
+          value: "~10",
+          label: "Core Workflows",
         },
         {
-          value: "React",
-          label: "Implementation",
-        },
-        {
-          value: "3",
-          label: "Design Team",
+          value: "Discovery → Prototype",
+          label: "Taken from discovery to a working prototype",
         },
       ],
 

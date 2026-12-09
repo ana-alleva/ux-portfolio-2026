@@ -1,4 +1,4 @@
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Mail } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { contactData } from "@/data/contact";
 import { navData } from "@/data/navBar";
@@ -27,20 +27,32 @@ export function Contact() {
               {contactData.description}
             </p>
 
-            <a
-              href={contactData.buttons.linkedin.href}
-              target="_blank"
-              rel="noreferrer"
-              className="mt-10 w-full sm:w-auto"
-            >
-              <Button
-                size="lg"
-                className="group h-12 w-full gap-2 rounded-full px-7 text-base sm:w-auto"
+            <div className="mt-10 flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
+              <a
+                href={contactData.buttons.linkedin.href}
+                target="_blank"
+                rel="noreferrer"
               >
-                {contactData.buttons.linkedin.label}
-                <ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-              </Button>
-            </a>
+                <Button
+                  size="lg"
+                  className="group h-12 w-full gap-2 rounded-full px-7 text-base sm:w-auto"
+                >
+                  {contactData.buttons.linkedin.label}
+                  <ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+                </Button>
+              </a>
+
+              <a href={contactData.buttons.email.href}>
+                <Button
+                  size="lg"
+                  variant="outline"
+                  className="group h-12 w-full gap-2 rounded-full border-white/30 px-7 text-base hover:border-pink-500 hover:bg-pink-500 hover:text-white sm:w-auto"
+                >
+                  <Mail className="h-4 w-4" />
+                  {contactData.buttons.email.label}
+                </Button>
+              </a>
+            </div>
           </div>
 
           <div className="relative mx-auto w-48 md:w-72">

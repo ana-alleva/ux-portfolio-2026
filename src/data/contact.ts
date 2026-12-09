@@ -2,7 +2,7 @@ export const contactData = {
   badge: "Open to Work",
   title: "Let's work together.",
   description:
-    "I'm currently open to remote UX/UI Designer opportunities on global international teams.",
+    "I'm currently open to remote Senior Product Designer opportunities on global international teams.",
 
   buttons: {
     linkedin: {
@@ -11,7 +11,7 @@ export const contactData = {
     },
     email: {
       label: "Send an Email",
-      href: "mailto:tuemail@ejemplo.com",
+      href: "mailto:aclaraalleva@gmail.com",
     },
     cv: {
       label: "Download CV",

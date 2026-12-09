@@ -15,6 +15,11 @@ type HeroAction = {
   external?: boolean;
 };
 
+type HeroHighlight = {
+  value: string;
+  label: string;
+};
+
 type AmaTravelHeroProps = {
   badge: string;
   title: string;
@@ -22,6 +27,7 @@ type AmaTravelHeroProps = {
   image: string;
   details: HeroDetail[];
   actions?: HeroAction[];
+  highlight?: HeroHighlight;
 };
 
 export function AmaTravelHero({
@@ -31,6 +37,7 @@ export function AmaTravelHero({
   image,
   details,
   actions,
+  highlight,
 }: AmaTravelHeroProps) {
   return (
     <section
@@ -51,6 +58,18 @@ export function AmaTravelHero({
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-primary md:text-xl">
           {description}
         </p>
+
+        {highlight && (
+          <div className="mt-8 flex max-w-2xl flex-col items-start gap-3 rounded-2xl border border-pink-500/30 bg-pink-500/5 p-5 sm:flex-row sm:items-center sm:gap-6 md:p-6">
+            <p className="shrink-0 font-serif text-5xl leading-none text-pink-500 md:text-6xl">
+              {highlight.value}
+            </p>
+
+            <p className="text-sm leading-6 text-white md:text-base">
+              {highlight.label}
+            </p>
+          </div>
+        )}
 
         {actions?.length ? (
           <div className="mt-8 flex flex-wrap gap-4">

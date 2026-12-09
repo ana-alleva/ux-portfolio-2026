@@ -5,7 +5,6 @@ import { CaseStudyNavigation } from "@/components/caseStudy/CaseStudyNavigation"
 import { AtalaRole } from "@/components/caseStudy/Atala/AtalaRole";
 import { AtalaLearnings } from "@/components/caseStudy/Atala/AtalaLearnings";
 import { AtalaDesignDecisions } from "@/components/caseStudy/Atala/AtalaDesignDecisions";
-import { AtalaSolution } from "@/components/caseStudy/Atala/AtalaSolution";
 import { AtalaEvaluation } from "@/components/caseStudy/Atala/AtalaEvaluation";
 import { AtalaOutcomes } from "@/components/caseStudy/Atala/AtalaOutcomes";
 import { AtalaValidation } from "@/components/caseStudy/Atala/AtalaValidation";
@@ -22,7 +21,6 @@ export function AtalaCaseStudy() {
     !caseStudy.role ||
     !caseStudy.learnings ||
     !caseStudy.designDecisions ||
-    !caseStudy.solutionOverview ||
     !caseStudy.evaluation ||
     !caseStudy.outcomes ||
     !caseStudy.validation
@@ -48,21 +46,13 @@ export function AtalaCaseStudy() {
         opportunity={caseStudy.context.opportunity}
         image={caseStudy.context.image}
       />
-      <AtalaRole
-        title={caseStudy.role.title}
-        items={caseStudy.role.items}
-      />
+      <AtalaRole title={caseStudy.role.title} items={caseStudy.role.items} />
       <AtalaLearnings
         title={caseStudy.learnings.title}
         tags={caseStudy.learnings.tags}
         cards={caseStudy.learnings.cards}
       />
       <AtalaDesignDecisions decisions={caseStudy.designDecisions} />
-      <AtalaSolution
-        title={caseStudy.solutionOverview.title}
-        description={caseStudy.solutionOverview.description}
-        items={caseStudy.solutionOverview.items}
-      />
       <AtalaEvaluation
         title={caseStudy.evaluation.title}
         description={caseStudy.evaluation.description}

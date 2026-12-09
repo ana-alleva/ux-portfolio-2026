@@ -5,7 +5,6 @@ import { CaseStudyNavigation } from "@/components/caseStudy/CaseStudyNavigation"
 import { AmaTravelRole } from "@/components/caseStudy/AmaTravel/AmaTravelRole";
 import { AmaTravelLearnings } from "@/components/caseStudy/AmaTravel/AmaTravelLearnings";
 import { AmaTravelDesignDecisions } from "@/components/caseStudy/AmaTravel/AmaTravelDesignDecisions";
-import { AmaTravelSolution } from "@/components/caseStudy/AmaTravel/AmaTravelSolution";
 import { AmaTravelEvaluation } from "@/components/caseStudy/AmaTravel/AmaTravelEvaluation";
 import { AmaTravelOutcomes } from "@/components/caseStudy/AmaTravel/AmaTravelOutcomes";
 import { AmaTravelValidation } from "@/components/caseStudy/AmaTravel/AmaTravelValidation";
@@ -22,7 +21,6 @@ export function AmaTravelCaseStudy() {
     !caseStudy.role ||
     !caseStudy.learnings ||
     !caseStudy.designDecisions ||
-    !caseStudy.solutionOverview ||
     !caseStudy.evaluation ||
     !caseStudy.outcomes ||
     !caseStudy.validation
@@ -38,6 +36,7 @@ export function AmaTravelCaseStudy() {
         description={caseStudy.hero.description}
         image={caseStudy.hero.image}
         details={caseStudy.hero.details}
+        highlight={caseStudy.hero.highlight}
         actions={caseStudy.hero.actions}
       />
       <AmaTravelContext
@@ -57,11 +56,6 @@ export function AmaTravelCaseStudy() {
         cards={caseStudy.learnings.cards}
       />
       <AmaTravelDesignDecisions decisions={caseStudy.designDecisions} />
-      <AmaTravelSolution
-        title={caseStudy.solutionOverview.title}
-        description={caseStudy.solutionOverview.description}
-        items={caseStudy.solutionOverview.items}
-      />
       <AmaTravelEvaluation
         title={caseStudy.evaluation.title}
         description={caseStudy.evaluation.description}

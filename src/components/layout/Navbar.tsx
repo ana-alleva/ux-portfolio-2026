@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Menu } from "lucide-react";
 import { useLocation } from "react-router";
 
@@ -8,6 +8,28 @@ import { navData } from "@/data/navBar";
 export function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
   const location = useLocation();
+
+  // On the home page the hero pill already shows the name,
+  // so the nav name only appears once the pill scrolls out of view.
+  const isHome = location.pathname === "/";
+  const [heroIdentityHidden, setHeroIdentityHidden] = useState(false);
+  const showName = !isHome || heroIdentityHidden;
+
+  useEffect(() => {
+    if (!isHome) return;
+
+    const element = document.getElementById("hero-identity");
+    if (!element) return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => setHeroIdentityHidden(!entry.isIntersecting),
+      { rootMargin: "-80px 0px 0px 0px" },
+    );
+
+    observer.observe(element);
+
+    return () => observer.disconnect();
+  }, [isHome]);
 
   const activeHash = location.hash;
 
@@ -29,9 +51,16 @@ export function Navbar() {
         {/* Logo */}
         <a
           href="/"
-          className="flex items-center gap-3 text-lg font-semibold tracking-tight text-white transition hover:text-pink-500"
+          aria-label={navData.title}
+          aria-hidden={!showName}
+          tabIndex={showName ? undefined : -1}
+          className={`flex items-center gap-3 text-lg font-semibold tracking-tight text-white transition-all duration-500 ease-out hover:text-pink-500 motion-reduce:transition-none ${
+            showName
+              ? "translate-y-0 opacity-100"
+              : "pointer-events-none -translate-y-1 opacity-0"
+          }`}
         >
-          <span className="h-2 w-2 rounded-full bg-emerald-400" />
+          <span className="h-2 w-2 shrink-0 rounded-full bg-emerald-400" />
           {navData.title}
         </a>
 

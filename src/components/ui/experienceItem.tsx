@@ -1,15 +1,42 @@
+type ExperienceMetric = {
+  value: string;
+  label: string;
+};
+
 type ExperienceItemProps = {
   years: string;
   role: string;
   company: string;
   description: string;
+  metrics?: ExperienceMetric[];
 };
+
+function ExperienceMetrics({ metrics }: { metrics?: ExperienceMetric[] }) {
+  if (!metrics?.length) return null;
+
+  return (
+    <div className="mt-6 flex flex-wrap gap-3">
+      {metrics.map((metric) => (
+        <div
+          key={metric.label}
+          className="rounded-2xl border border-white/10 bg-white/5 px-4 py-3"
+        >
+          <p className="font-serif text-2xl leading-none text-pink-500">
+            {metric.value}
+          </p>
+          <p className="mt-1.5 text-xs text-primary">{metric.label}</p>
+        </div>
+      ))}
+    </div>
+  );
+}
 
 export function ExperienceItem({
   years,
   role,
   company,
   description,
+  metrics,
 }: ExperienceItemProps) {
   return (
     <>
@@ -26,6 +53,8 @@ export function ExperienceItem({
         </p>
 
         <p className="mt-6 leading-8 text-primary">{description}</p>
+
+        <ExperienceMetrics metrics={metrics} />
       </div>
 
       {/* Desktop */}
@@ -51,6 +80,8 @@ export function ExperienceItem({
           <p className="mt-6 max-w-4xl text-base leading-8 text-primary">
             {description}
           </p>
+
+          <ExperienceMetrics metrics={metrics} />
         </div>
       </div>
     </>
